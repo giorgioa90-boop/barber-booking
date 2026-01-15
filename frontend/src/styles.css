@@ -1,0 +1,218 @@
+/* =========================
+   🎨 PALETTE AM BARBER
+   ========================= */
+:root {
+  /* 🌑 Brand verde scuro */
+  --background: #0f2a1e;
+  --brand-green-900: #0f2a1e;
+  --brand-green-800: #143b2a;
+  --brand-green-700: #1f5a3f;
+
+  /* 🌿 Accenti */
+  --accent-green: #2f8f68;
+  --accent-green-soft: #dff3ea;
+
+  /* 🤍 Superfici */
+  --surface: #ffffff;
+
+  /* 🖋 Testi */
+  --text-primary: #0f172a;
+  --text-inverse: #ffffff;
+  --text-muted: #6b7280;
+
+  /* ❌ Errori */
+  --error-bg: #fdecea;
+  --error-text: #611a15;
+}
+
+/* ======================
+   SFONDO GENERALE
+====================== */
+body {
+  background: var(--background);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* ======================
+   CONTENITORE APP
+====================== */
+.app-container {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 16px;
+  min-height: 100vh;
+}
+
+
+/* =========================
+   🌍 PAGINA
+   ========================= */
+.page {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 16px;
+  background: #f8fafc;
+  border-radius: 16px;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Arial, sans-serif;
+}
+
+/* =========================
+   🧱 CARD
+   ========================= */
+.card {
+ background: var(--surface);
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* =========================
+   🏷 TITOLI
+   ========================= */
+.card-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #0f172a;
+}
+
+/* =========================
+   🔘 BOTTONI
+   ========================= */
+.button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid var(--brand-green-700);
+  background: #fff;
+  color: var(--brand-green-700);
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.button--active {
+  background: var(--brand-green-700);
+  color: var(--text-inverse);
+}
+
+.button-primary {
+  width: 100%;
+  padding: 16px;
+  background: var(--accent-green);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 18px;
+}
+
+.button-primary:hover {
+  background: #256f52;
+}
+
+/* =========================
+   ⏰ SLOT ORARI
+   ========================= */
+.slots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.slot {
+  flex: 1 1 45%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.slot--active {
+  background: #1f6feb;
+  color: #ffffff;
+  border-color: #1f6feb;
+}
+
+/* =========================
+   📅Calendario
+   ========================= */
+
+.rdp-day_selected {
+  background-color: var(--accent-green) !important;
+  color: white !important;
+}
+
+.rdp-day_disabled {
+  opacity: 0.3;
+}
+
+/* =========================
+   📅 DAY PICKER - SELEZIONE
+   ========================= */
+
+/* Giorno selezionato */
+.rdp-day_selected,
+.rdp-day_selected:hover,
+.rdp-day_selected:focus {
+  background-color: var(--accent-green) !important;
+  color: var(--text-inverse) !important;
+  border-radius: 999px; /* cerchio perfetto */
+}
+
+/* Bordo del giorno selezionato */
+.rdp-day_selected {
+  border: 2px solid var(--brand-green-700);
+}
+
+/* Oggi (non selezionato) */
+.rdp-day_today:not(.rdp-day_selected) {
+  color: var(--brand-green-700);
+  font-weight: 600;
+}
+
+/* Giorni disabilitati */
+.rdp-day_disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+
+/* =========================
+   🧾 INPUT
+   ========================= */
+.input {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  margin-top: 8px;
+  box-sizing: border-box;
+}
+
+/* =========================
+   ⚠️ ERRORI
+   ========================= */
+.error {
+  color: #dc2626;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+/* =========================
+   ⭐ INFO
+   ========================= */
+.info-box {
+  margin-top: 12px;
+  padding: 12px;
+  background: #eef2ff;
+  border-radius: 10px;
+  font-size: 14px;
+}
